@@ -7,7 +7,7 @@ from datetime import datetime
 app = Flask(__name__)
 
 # Configuration
-GEMINI_API_KEY = os.getenv('GEMINI_API_KEY', 'AIzaSyApCW6TL9B3qV38GQ1UZpey0aqFgfKnt1Q')  # Add your API key here
+GEMINI_API_KEY = os.getenv('GEMINI_API_KEY', 'Add your Gemini API key')
 GEMINI_API_URL = "https://generativelanguage.googleapis.com/v1/models/gemini-1.5-flash:generateContent"
 
 # Fallback responses when API is unavailable
