@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>చదువు మిత్రుడు - Chaduvu Mitra</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="header">
+        <h1>📚 చదువు మిత్రుడు</h1>
+        <p>తెలుగు మాట్లాడే విద్యార్థులకు AI సహాయకుడు</p>
+    </div>
+    <div class="chat-container">
+        <div class="chat-messages" id="chatMessages">
+            <div class="welcome-message">
+                <h2>🎓 స్వాగతం!</h2>
+                <p>నేను మీ చదువు మిత్రుడు. మీకు ఎలా సహాయపడగలను?</p>
+                <p>• గణితం, సైన్స్, సామాజిక శాస్త్రం సమాధానాలు</p>
+                <p>• పరీక్ష సిద్ధత సలహాలు</p>
+                <p>• వృత్తి మార్గదర్శనం</p>
+                <p>• ప్రేరణ మరియు భావనాత్మక మద్దతు</p>
+            </div>
+        </div>
+        <div class="quick-actions">
+            <div class="quick-buttons">
+                <button class="quick-btn" onclick="sendQuickMessage('గణితంలో సహాయం కావాలి')">🔢 గణితం</button>
+                <button class="quick-btn" onclick="sendQuickMessage('సైన్స్ సమాధానం కావాలి')">🔬 సైన్స్</button>
+                <button class="quick-btn" onclick="sendQuickMessage('సామాజిక శాస్త్రం సమాధానం')">📖 సామాజిక శాస్త్రం</button>
+                <button class="quick-btn" onclick="sendQuickMessage('వృత్తి సలహా కావాలి')">💼 వృత్తి సలహా</button>
+                <button class="quick-btn" onclick="sendQuickMessage('పరీక్ష సిద్ధత సలహాలు')">📝 పరీక్ష సిద్ధత</button>
+                <button class="quick-btn" onclick="sendQuickMessage('ప్రేరణ కావాలి')">💪 ప్రేరణ</button>
+            </div>
+        </div>
+        <div class="typing-indicator" id="typingIndicator">
+            <div class="typing-dots">
+                <div class="typing-dot"></div>
+                <div class="typing-dot"></div>
+                <div class="typing-dot"></div>
+            </div>
+        </div>
+        <div class="input-container">
+            <form class="input-form" id="chatForm">
+                <textarea 
+                    class="message-input" 
+                    id="messageInput" 
+                    placeholder="మీ ప్రశ్నను ఇక్కడ టైప్ చేయండి..."
+                    rows="1"
+                ></textarea>
+                <button type="submit" class="send-button" id="sendButton">
+                    ➤
+                </button>
+            </form>
+        </div>
+    </div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
